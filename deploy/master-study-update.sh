@@ -4,7 +4,15 @@ set -euo pipefail
 cd /var/www/master-study
 git config --global --add safe.directory /var/www/master-study
 before=$(git rev-parse HEAD)
-git fetch --depth 1 origin main
+for attempt in 1 2 3; do
+  if git fetch --depth 1 origin main; then
+    break
+  fi
+  if [ "$attempt" = 3 ]; then
+    exit 1
+  fi
+  sleep 10
+done
 remote=$(git rev-parse origin/main)
 
 if [ "$before" != "$remote" ]; then
