@@ -41,5 +41,5 @@ const server = http.createServer(async (request, response) => {
 });
 
 server.listen(port, host, () => {
-  console.log(`申硕闯关营已启动：http://${host}:${port}`);
+  console.log(`申硕学习已启动：http://${host}:${port}`);
 });
