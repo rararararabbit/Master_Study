@@ -1,4 +1,4 @@
-const CACHE = "master-study-direct-v25";
+const CACHE = "master-study-direct-v26";
 const ASSETS = ["./", "./index.html", "./styles.css", "./material-web.bundle.js", "./course-data.js", "./english-grammar.js", "./exam-data.js", "./business-full.js", "./english-full.js", "./app.js", "./training.js", "./game.js", "./icon.svg", "./manifest.webmanifest"];
 
 self.addEventListener("install", event => {

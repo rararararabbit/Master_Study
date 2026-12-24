@@ -451,3 +451,8 @@ pre, .question-text, .exam-answer, .course-summary-text strong, .learned-item p,
   .lesson-picker select { width: 126px; padding-left: 10px; padding-right: 27px; font-size: 11px; }
   .lesson-picker::after { right: 10px; }
 }
+
+@media (max-width: 360px) {
+  .subject-button { min-width: 64px; padding: 8px 6px; font-size: 11px; }
+  .lesson-picker select { width: 140px; font-size: 10px; }
+}
