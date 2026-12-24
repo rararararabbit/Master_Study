@@ -1,0 +1,6 @@
+[Unit]
+Description=Update Master Study from GitHub
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/master-study-update.sh
