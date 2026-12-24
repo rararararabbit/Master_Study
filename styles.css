@@ -428,3 +428,20 @@ md-option { display: block; min-width: 220px; }
 @media (max-width: 680px) {
   .boss-dialog { width: calc(100% - 20px); max-width: calc(100% - 20px); }
 }
+
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video, canvas, select, input, textarea { max-width: 100%; }
+pre, .question-text, .exam-answer, .course-summary-text strong, .learned-item p, .writing-prompt { overflow-wrap: anywhere; word-break: break-word; }
+@media (max-width: 680px) {
+  .bottom-tabs > * { min-width: 0; min-height: 52px; white-space: nowrap; }
+  .subject-button, .boss-button, .primary-action, .secondary-action, .library-button { min-height: 44px; }
+  .boss-close { width: 36px; height: 36px; flex-basis: 36px; }
+}
+@media (max-width: 360px) {
+  .game-hud { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  .game-record > span:first-child { display: none; }
+  .lesson-title { font-size: 22px; }
+  .step-card { padding: 22px 16px; }
+  .exam-answer { font-size: 16px; }
+  .content-tabs button { padding-left: 12px; padding-right: 12px; }
+}
