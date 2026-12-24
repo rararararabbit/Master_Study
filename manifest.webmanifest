@@ -1,0 +1,13 @@
+{
+  "name": "申硕学习",
+  "short_name": "申硕学习",
+  "description": "同等学力申硕工商管理与英语互动学习",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#4c5ed0",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

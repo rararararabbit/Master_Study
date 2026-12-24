@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4c5ed0">
+  <meta name="description" content="同等学力申硕工商管理与英语互动学习。">
+  <title>申硕学习 · 边学边练</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="material-web.bundle.js"></script>
+  <script src="course-data.js" defer></script>
+  <script src="english-grammar.js" defer></script>
+  <script src="exam-data.js" defer></script>
+  <script src="business-full.js" defer></script>
+  <script src="english-full.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="training.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header class="study-header">
+    <div class="header-inner">
+      <div class="brand"><span class="brand-mark">学</span><strong>申硕学习</strong></div>
+      <div class="subject-switch" role="tablist" aria-label="选择科目">
+        <md-text-button class="subject-button active" data-subject="business" role="tab" aria-selected="true">工商管理</md-text-button>
+        <md-text-button class="subject-button" data-subject="english" role="tab" aria-selected="false">英语</md-text-button>
+      </div>
+      <label class="lesson-picker"><span class="sr-only">选择课程</span><select id="lesson-select" aria-label="选择课程"></select></label>
+    </div>
+  </header>
+
+  <main>
+    <section class="lesson-shell app-view" id="view-learn">
+    <div class="lesson-status">
+      <span id="lesson-position">第1 / 20课</span>
+      <md-linear-progress id="lesson-progress-bar" aria-label="本课进度" value="0"></md-linear-progress>
+      <span id="step-position">1 / 4</span>
+    </div>
+    <h1 class="lesson-title" id="lesson-title"></h1>
+    <section class="step-card" id="step-card" aria-live="polite"></section>
+    <div class="lesson-footer">
+      <md-text-button class="previous-button" id="previous-step">上一步</md-text-button>
+    </div>
+    </section>
+
+    <section class="content-shell app-view" id="view-library" hidden>
+      <div class="content-heading"><h1 id="library-title">全部课程</h1><p id="library-summary"></p></div>
+      <div class="content-tabs" role="tablist" aria-label="筛选知识">
+        <button class="active" data-library-tab="all" role="tab" aria-selected="true">全部知识</button>
+        <button data-library-tab="learned" role="tab" aria-selected="false">已学</button>
+        <button data-library-tab="upcoming" role="tab" aria-selected="false">未学</button>
+      </div>
+      <div id="library-content"></div>
+    </section>
+
+    <section class="content-shell app-view" id="view-training" hidden>
+      <div class="content-heading"><h1 id="training-title">专项训练</h1><p id="training-summary"></p></div>
+      <div class="content-tabs" id="training-tabs" role="tablist" aria-label="训练类型">
+        <button class="active" data-training-mode="business" role="tab">工商章节</button>
+        <button data-training-mode="samples" role="tab">英语样卷</button>
+        <button data-training-mode="vocabulary" role="tab">词汇词组</button>
+        <button data-training-mode="writing" role="tab">主观与写作</button>
+      </div>
+      <div id="training-content"></div>
+    </section>
+
+    <section class="content-shell app-view" id="view-plan" hidden>
+      <div class="content-heading"><h1>20周学习计划</h1><p id="plan-summary"></p></div>
+      <div class="plan-method">新知识 → 当堂做题 → 本课末复习 → 下一课复习 → 3课后再次复习</div>
+      <div id="plan-content"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-tabs" aria-label="主要页面">
+    <md-text-button class="active" data-app-view="learn" aria-current="page"><span>01</span>学习</md-text-button>
+    <md-text-button data-app-view="library"><span>02</span>全部课程</md-text-button>
+    <md-text-button data-app-view="training"><span>03</span>专项训练</md-text-button>
+    <md-text-button data-app-view="plan"><span>04</span>学习计划</md-text-button>
+  </nav>
+</body>
+</html>

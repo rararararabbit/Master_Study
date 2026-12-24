@@ -1,0 +1,17 @@
+{
+  "name": "master-study-direct",
+  "version": "1.0.0",
+  "private": true,
+  "description": "同等学力申硕工商管理与英语互动学习应用",
+  "scripts": {
+    "start": "node server.mjs",
+    "build:ui": "esbuild node_modules/@material/web/all.js --bundle --minify --format=esm --outfile=material-web.bundle.js",
+    "check": "node --check app.js && node --check training.js && node --check game.js && node --check course-data.js && node --check english-grammar.js && node --check exam-data.js && node --check business-full.js && node --check english-full.js && node --check server.mjs && node --check sw.js"
+  },
+  "dependencies": {
+    "@material/web": "^2.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
