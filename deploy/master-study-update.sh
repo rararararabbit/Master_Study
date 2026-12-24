@@ -9,6 +9,8 @@ remote=$(git rev-parse origin/main)
 
 if [ "$before" != "$remote" ]; then
   git reset --hard origin/main
-  npm ci --no-audit --no-fund
-  systemctl restart master-study.service
+  if git diff --name-only "$before" "$remote" -- server.mjs package.json package-lock.json | grep -q .; then
+    npm ci --no-audit --no-fund
+    systemctl restart master-study.service
+  fi
 fi
